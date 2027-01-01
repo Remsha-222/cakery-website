@@ -19,3 +19,4 @@ Open `index.html` through any static server (for example `npx http-server`).
 3. Secure staff login for the admin (the `#admin` page here is a browser-only demo with no login and must not ship publicly).
 4. Payment gateway if online payment is wanted; until then orders are requests confirmed by phone or WhatsApp.
 5. Domain, hosting, analytics, and legal review of the policy pages.
+live link: https://remsha-222.github.io/cakery-website/
